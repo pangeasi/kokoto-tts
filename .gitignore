@@ -1,0 +1,33 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+.venv
+.venv*/
+.venv312
+venv/
+env/
+
+# Local environment files
+.env
+.env.*
+
+# Downloaded model assets
+models/
+
+# Generated audio outputs
+*.wav
+
+# macOS
+.DS_Store

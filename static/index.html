@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kokoro TTS Spanish Stream</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="panel hero">
+        <h1>Kokoro TTS</h1>
+        <p class="lede">
+          Escribe un texto, pulsa el botón y la reproducción empezará en cuanto
+          lleguen los primeros chunks de audio.
+        </p>
+      </section>
+
+      <section class="panel controls">
+        <label class="field">
+          <span>Texto</span>
+          <textarea id="text" rows="7"></textarea>
+        </label>
+
+        <div class="row">
+          <label class="field compact">
+            <span>Voz</span>
+            <select id="voice"></select>
+          </label>
+
+          <label class="field compact">
+            <span>Velocidad</span>
+            <input
+              id="speed"
+              type="range"
+              min="0.5"
+              max="2"
+              step="0.1"
+              value="1"
+            />
+            <output id="speed-value">1.0x</output>
+          </label>
+        </div>
+
+        <div class="actions">
+          <button id="play" class="primary">Reproducir en stream</button>
+          <button id="export" class="primary alt">Exportar WAV</button>
+          <button id="stop" class="secondary" disabled>Detener</button>
+        </div>
+      </section>
+
+      <section class="panel status-panel">
+        <div class="status-line">
+          <span class="status-dot" id="status-dot"></span>
+          <strong id="status">Listo</strong>
+        </div>
+        <p id="details" class="details">Esperando texto para sintetizar.</p>
+        <div class="export-progress" id="export-progress" hidden>
+          <div class="export-progress-head">
+            <span>Progreso de exportacion</span>
+            <strong id="export-progress-value">0%</strong>
+          </div>
+          <progress id="export-progress-bar" max="100" value="0"></progress>
+          <p id="export-progress-detail" class="details">
+            Preparando la exportacion...
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/static/app.js"></script>
+  </body>
+</html>

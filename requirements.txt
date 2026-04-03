@@ -1,0 +1,4 @@
+kokoro-tts==2.3.0
+misaki==0.9.4
+fastapi==0.115.12
+uvicorn==0.34.0

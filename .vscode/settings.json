@@ -1,0 +1,7 @@
+{
+  "files.exclude": {
+    "**/.venv": true,
+    "**/.venv312": true,
+    "**/__pycache__": true
+  }
+}
