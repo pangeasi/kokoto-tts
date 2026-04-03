@@ -31,6 +31,8 @@ Abrir en el navegador:
 http://127.0.0.1:8000
 ```
 
+![Interfaz web de Kokoro TTS](web-interface.png)
+
 La interfaz permite:
 
 - escribir un texto en español,
